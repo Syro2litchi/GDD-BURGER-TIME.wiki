@@ -40,11 +40,29 @@ A la suite de cette animation la boucle de jeu reprends à la [phase 2](https://
 
 Lorsque le cuisinier est touché par un ennemi, le jeu reprends à la [phase 2](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#phase-2) en gardant le progrès déjà effectué sur le niveau.
 
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 150350" src="https://github.com/user-attachments/assets/142f1181-319f-45d3-8b2a-46062a940c7b" />
+
 
 ***
 
 ### Dernière vie perdue
 
-Lorsque le cuisinier est touché par un ennemi et qu'il n'as plus de vie en réserve, le joueur est confronté à un écran Game Over, puis la partie s'arrête.
+Lorsque le cuisinier est touché par un ennemi et qu'il n'as plus de vie en réserve, le joueur est confronté à un écran "Game Over", puis la partie s'arrête.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 142442" src="https://github.com/user-attachments/assets/37f51f00-3399-4de0-9f2c-d7b4d1f58b6c" />
+
+***
+
+### Ecran des meilleurs scores
+
+Après que la partie soit arrêtée par un Game Over, un écran des meilleurs scores est montré au joueur.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 150758" src="https://github.com/user-attachments/assets/7f7427ab-a0b1-4b04-9fe3-a52d8b8cdfad" />
+
+***
+
+### Score de la partie
+
+A la suite des meilleurs scores, le score de la partie jouée est montré au affiché à l'écran.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 150803" src="https://github.com/user-attachments/assets/8258969d-3415-4dfd-9f29-b3611fc15277" />
