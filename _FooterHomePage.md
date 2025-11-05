@@ -1,0 +1,1 @@
+Bienvenue sur le wiki de cet exercice de reverse GDD du jeu BurgerTime.
