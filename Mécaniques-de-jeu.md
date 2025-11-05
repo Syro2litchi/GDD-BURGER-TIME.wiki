@@ -4,4 +4,32 @@ Les déplacements de BurgerTime s'effectuent sur la gauche et sur la droite, ain
 
 ***
 
-### 
+### Poivre
+
+Le poivre est une mécanique défensive mise à disposition du joueur. Il est possible de lancer du poivre grâce aux [contrôles du poivre](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Contr%C3%B4les#contr%C3%B4les-du-poivre). Si un ennemi reçoit du poivre, il est immobilisé un instant et le joueur peux passer sur la position de se dernier sans être touché.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 163252" src="https://github.com/user-attachments/assets/4d3dd0ce-360c-4e00-89ad-f4260a00f12b" />
+
+***
+
+### Confectionner un burger
+
+Pour confectionner un burger, il faut [faire chuter ses éléments](url) dans leurs emplacements en bas de l'écran. Une fois les quatre burgers du niveau confectionnés, le niveau suivant se lance.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 163518" src="https://github.com/user-attachments/assets/208b232c-3645-4e09-a634-a8f196ccac90" />
+
+***
+
+### Ecraser un ennemi
+
+Lorsque le joueur réussit à faire tomber un élément du burger sur un ou plusieurs ennemis, ces derniers sont écrasés, accordant des points bonus au joueur et détruisant les ennemis. D'autres les remplacent ensuite, arrivant en jeu depuis les bords de l'écran.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 163404" src="https://github.com/user-attachments/assets/a1338432-ec91-46ce-ae72-a5d50da471e5" />
+
+***
+
+### Faire tomber un élément du burger
+
+Il est possible de faire chuter les éléments du burger en marchant entièrement dessus grâce aux [contrôles de déplacement](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Contr%C3%B4les#contr%C3%B4les-de-d%C3%A9placements). Faire tomber des éléments des burgers les uns sur les autres est la seule manière de les confectionner.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 163237" src="https://github.com/user-attachments/assets/b2a7b9a9-7fe8-4296-aa87-09395ad1bf6d" />
