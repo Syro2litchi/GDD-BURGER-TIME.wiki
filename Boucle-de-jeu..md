@@ -32,13 +32,13 @@ Lors du succès d'un niveau, une animation de victoire se lance.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 144010" src="https://github.com/user-attachments/assets/2cbc7da5-609d-49f5-8b4d-b4136c30e97a" />
 
-A la suite de cette animation la boucle de jeu reprends à la [phase 2](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#phase-2), avec un nouveau niveau.
+A la suite de cette animation la boucle de jeu reprends au [lancement du niveau](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#lancement-du-niveau), avec un nouveau niveau.
 
 ***
 
 ### Vie perdue
 
-Lorsque le cuisinier est touché par un ennemi, le jeu reprends à la [phase 2](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#phase-2) en gardant le progrès déjà effectué sur le niveau.
+Lorsque le cuisinier est touché par un ennemi, le jeu reprends au [lancement du niveau](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#lancement-du-niveau) en gardant le progrès déjà effectué sur le niveau.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 150350" src="https://github.com/user-attachments/assets/142f1181-319f-45d3-8b2a-46062a940c7b" />
 
