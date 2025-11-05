@@ -1,1 +1,1 @@
-## Bienvenue sur le wiki de cet exercice de reverse GDD du jeu BurgerTime.
+## Bienvenue sur le wiki de cet exercice de reverse GDD du jeu [BurgerTime](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/_FooterHomePage).
