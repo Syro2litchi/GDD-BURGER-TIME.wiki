@@ -2,7 +2,7 @@ Une fois le bouton Start pressé, le jeu se lance.
 
 ***
 
-### Phase 1
+### Game Ready
 
 La première phase de jeu est l'affichage du texte "Game Ready", qui indique au joueur de se tenir prêt au lancement de la partie.
 
@@ -10,7 +10,7 @@ La première phase de jeu est l'affichage du texte "Game Ready", qui indique au 
 
 ***
 
-### Phase 2
+### Lancement du niveau
 
 Le Joueur et le niveau apparaissent ensuite.
 
@@ -18,7 +18,7 @@ Le Joueur et le niveau apparaissent ensuite.
 
 ***
 
-### Phase 3
+### Début du jeu
 
 Puis il est possible de se déplacer et les ennemis arrivent depuis les bords de l'écran.
 
@@ -26,7 +26,7 @@ Puis il est possible de se déplacer et les ennemis arrivent depuis les bords de
 
 ***
 
-### Phase 4
+### Réussite d'un niveau
 
 Lors du succès d'un niveau, une animation de victoire se lance.
 
