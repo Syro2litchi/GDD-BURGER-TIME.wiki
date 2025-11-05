@@ -1,0 +1,43 @@
+Une fois le bouton Start pressé, le jeu se lance. 
+
+***
+
+**Phase 1**
+
+La première phase de jeu est l'affichage du texte "Game Ready", qui indique au joueur de se tenir prêt au lancement de la partie.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 142537" src="https://github.com/user-attachments/assets/2437c8c1-51ad-4e1a-8d57-ad3f00016538" />
+
+***
+
+**Phase 2**
+
+Le Joueur et le niveau apparaissent ensuite.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 143323" src="https://github.com/user-attachments/assets/e35f6691-353b-48ad-8e19-3690cbf2c185" />
+
+***
+
+**Phase 3**
+
+Puis il est possible de se déplacer et les ennemis arrivent depuis les bords de l'écran.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 143452" src="https://github.com/user-attachments/assets/7cfc6bf7-4864-45cc-8c6c-e21d14d127c6" />
+
+***
+
+**Phase 4**
+
+Lors du succès d'un niveau, une animation de victoire se lance.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 144010" src="https://github.com/user-attachments/assets/2cbc7da5-609d-49f5-8b4d-b4136c30e97a" />
+
+A la suite de cette animation la boucle de jeu reprends à la phase 2, avec un nouveau niveau.
+
+***
+
+Lorsque le cuisinier est touché par un ennemi, le jeu reprends à la phase 2 en gardant le progrès déjà effectué sur le niveau.
+
+
+***
+
