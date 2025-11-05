@@ -9,3 +9,7 @@
 ***
 
 ## Présentation du jeu
+### Genre
+* Platformer
+
+
