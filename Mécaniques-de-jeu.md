@@ -14,7 +14,7 @@ Le poivre est une mécanique défensive mise à disposition du joueur. Il est po
 
 ### Confectionner un burger
 
-Pour confectionner un burger, il faut [faire chuter ses éléments](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu#faire-tomber-un-%C3%A9l%C3%A9ment-du-burger) dans leurs emplacements en bas de l'écran. Une fois les quatre burgers du niveau confectionnés, le niveau suivant se lance.
+Pour confectionner un burger, il faut [faire chuter ses éléments](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu#faire-tomber-un-%C3%A9l%C3%A9ment-du-burger) dans leurs emplacements en bas de l'écran. Une fois les quatre burgers du niveau confectionnés, le [niveau suivant](url) se lance.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 163518" src="https://github.com/user-attachments/assets/208b232c-3645-4e09-a634-a8f196ccac90" />
 
