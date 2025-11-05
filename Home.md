@@ -12,4 +12,9 @@
 ### Genre
 * Platformer
 
+### Concept 
+Burger Time est un platformer dans lequel vous contrôlez un cuisinier qui doit grimper à des échelles et marcher sur des aliments afin de les faire tomber. Les aliments qui chutent ainsi créent un burger au bas de l'écran, couche par couche. Cependant, le joueur doit aussi éviter des ennemis qui bloque son chemin et le suivent pour le mettre hors-jeu.
+
+### But du jeu 
+L'objectif du joueur dans Burger time est de cumuler le plus de points possibles en empilant des burgers.
 
