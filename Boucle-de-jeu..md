@@ -2,7 +2,7 @@ Une fois le bouton Start pressé, le jeu se lance.
 
 ***
 
-**Phase 1**
+### Phase 1
 
 La première phase de jeu est l'affichage du texte "Game Ready", qui indique au joueur de se tenir prêt au lancement de la partie.
 
@@ -10,7 +10,7 @@ La première phase de jeu est l'affichage du texte "Game Ready", qui indique au 
 
 ***
 
-**Phase 2**
+### Phase 2
 
 Le Joueur et le niveau apparaissent ensuite.
 
@@ -18,7 +18,7 @@ Le Joueur et le niveau apparaissent ensuite.
 
 ***
 
-**Phase 3**
+### Phase 3
 
 Puis il est possible de se déplacer et les ennemis arrivent depuis les bords de l'écran.
 
@@ -26,17 +26,17 @@ Puis il est possible de se déplacer et les ennemis arrivent depuis les bords de
 
 ***
 
-**Phase 4**
+### Phase 4
 
 Lors du succès d'un niveau, une animation de victoire se lance.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 144010" src="https://github.com/user-attachments/assets/2cbc7da5-609d-49f5-8b4d-b4136c30e97a" />
 
-A la suite de cette animation la boucle de jeu reprends à la phase 2, avec un nouveau niveau.
+A la suite de cette animation la boucle de jeu reprends à la [phase 2](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu./_edit#phase-2), avec un nouveau niveau.
 
 ***
 
-Lorsque le cuisinier est touché par un ennemi, le jeu reprends à la phase 2 en gardant le progrès déjà effectué sur le niveau.
+Lorsque le cuisinier est touché par un ennemi, le jeu reprends à la [phase 2](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu./_edit#phase-2) en gardant le progrès déjà effectué sur le niveau.
 
 
 ***
