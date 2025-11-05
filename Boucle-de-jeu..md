@@ -36,8 +36,15 @@ A la suite de cette animation la boucle de jeu reprends à la [phase 2](https://
 
 ***
 
+### Vie perdue
+
 Lorsque le cuisinier est touché par un ennemi, le jeu reprends à la [phase 2](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#phase-2) en gardant le progrès déjà effectué sur le niveau.
 
 
 ***
 
+### Dernière vie perdue
+
+Lorsque le cuisinier est touché par un ennemi et qu'il n'as plus de vie en réserve, le joueur est confronté à un écran Game Over, puis la partie s'arrête.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 142442" src="https://github.com/user-attachments/assets/37f51f00-3399-4de0-9f2c-d7b4d1f58b6c" />
