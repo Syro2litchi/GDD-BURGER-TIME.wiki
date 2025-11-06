@@ -1,10 +1,12 @@
-Etant donné que BurgerTime est un jeu avec différent niveaux, le Level design entre forcément en compte. Le jeu est construit en six niveaux. Au delà du sixième niveau, la disposition des niveaux est bouclée de cette manière :
+Etant donné que BurgerTime est un jeu avec différent niveaux, le Level design entre forcément en compte. Le jeu est construit en six niveaux. Au delà du sixième niveau, les niveaux sont bouclés et il y a plus d'ennemis par niveau. 
+
+La disposition des niveaux est bouclée de cette manière :
 
 1 > 2 > 3 > 5 > 6 > 1 > 2 > 3...
 
 ***
 
-### Les niveaux sont disposés comme suit : 
+### Les niveaux sont construits comme suit : 
 
 ### Premier niveau
 
