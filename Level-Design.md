@@ -1,6 +1,10 @@
-Etant donné que BurgerTime est un jeu avec différent niveaux, le Level design entre forcément en compte. Le jeu est construit en neuf niveaux.
+Etant donné que BurgerTime est un jeu avec différent niveaux, le Level design entre forcément en compte. Le jeu est construit en six niveaux. Au delà du sixième niveau, la disposition des niveaux est bouclée de cette manière :
+
+1 > 2 > 3 > 5 > 6 > 1 > 2 > 3...
 
 ***
+
+### Les niveaux sont disposés comme suit : 
 
 ### Premier niveau
 
@@ -35,21 +39,3 @@ Etant donné que BurgerTime est un jeu avec différent niveaux, le Level design 
 ### Sixième niveau
 
 <img width="900" height="700" alt="lv6" src="https://github.com/user-attachments/assets/f86024fa-9de5-4159-931b-cd0f85321dcc" />
-
-***
-
-### Septième niveau
-
-<img width="900" height="700" alt="lv7" src="https://github.com/user-attachments/assets/b3daeda0-2434-4c9d-a4f1-b75fec74767c" />
-
-***
-
-### Huitième niveau
-
-<img width="900" height="700" alt="lv8" src="https://github.com/user-attachments/assets/3f1e4bf8-6267-42a0-a047-21f28307e218" />
-
-***
-
-### Neuvième niveau
-
-<img width="900" height="700" alt="lv9" src="https://github.com/user-attachments/assets/a4ffd58d-dc99-4d43-90a0-19218aee9b6d" />
