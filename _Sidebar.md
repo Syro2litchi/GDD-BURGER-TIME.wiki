@@ -8,7 +8,7 @@
 1. [Mécaniques du jeu](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu)
 1. [Ennemis](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Ennemis)
    1. [Mr Hot dog](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Ennemis#le-hot-dog)
-   1. [Mr Egg]()
+   1. [Mr Egg](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Ennemis#l%C5%93uf)
    1. [Mr Pickle]()
 
 1. [Level Design](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Level-Design)
