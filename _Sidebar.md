@@ -7,3 +7,4 @@
 7. [Boucle de jeu](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.)
 8. [Mécaniques du jeu](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu)
 9. [Ennemis](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Ennemis)
+10. [Level Design](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Level-Design)
