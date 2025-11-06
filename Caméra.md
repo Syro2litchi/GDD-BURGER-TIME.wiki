@@ -1,6 +1,6 @@
 La caméra permet de voir le jeu de face. Elle affiche : 
 
-* Le niveau, avec le joueur, les ennemis, et les couches de nourritures pour assembler les burgers.
+* Le niveau, avec le joueur, les ennemis, et les couches de nourritures et les assiettes pour assembler les burgers.
 
 1. Les vies restantes du joueur, en bas à gauche de l'écran.
 
