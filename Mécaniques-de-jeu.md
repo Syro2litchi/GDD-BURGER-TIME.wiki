@@ -14,7 +14,7 @@ Le poivre est une mécanique défensive mise à disposition du joueur. Il est po
 
 ### Glace, thé, et frites
 
-La glace, le thé, et les frites sont des objets qui peuvent apparaître dans le niveau. Une fois récoltés, ils donnent respectivement 500, 1000, et 1500 points en plus de donner une utilisation supplémentaire du [poivre]().
+La glace, le thé, et les frites sont des objets qui peuvent apparaître dans le niveau. Une fois récoltés, ils donnent respectivement 500, 1000, et 1500 points en plus de donner une utilisation supplémentaire du [poivre](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu#poivre).
 
 ***
 
