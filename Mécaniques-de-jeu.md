@@ -20,6 +20,10 @@ La glace, le thé, et les frites sont des objets qui peuvent apparaître dans le
 
 ***
 
+### Gagner une vie
+
+Il est possible de gagner une vie supplémentaire tous les 20 000 points de score atteints.
+
 ### Confectionner un burger
 
 Pour confectionner un burger, il faut [faire chuter ses éléments](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu#faire-tomber-un-%C3%A9l%C3%A9ment-du-burger) dans leurs emplacements en bas de l'écran. Une fois les quatre burgers du niveau confectionnés, le [niveau suivant](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#lancement-du-niveau) se lance.
