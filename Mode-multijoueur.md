@@ -1,1 +1,1 @@
-Il est possible de jouer à BurgerTime en multijoueur à deux. Dans ce cas, les parties se déroulent normalement, et le joueur qui a le contrôle du personnage change à chaque perte d'une vie.
+Il est possible de jouer à BurgerTime en **multijoueur à deux**. Dans ce cas, les parties se déroulent normalement, et le joueur qui a le **contrôle du personnage change** à **chaque perte d'une vie**.
