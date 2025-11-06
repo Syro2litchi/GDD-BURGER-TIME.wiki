@@ -44,6 +44,8 @@ Lorsque le joueur réussit à faire tomber un élément du burger sur un ou plus
 
 ### Faire tomber un élément du burger
 
-Il est possible de faire chuter les éléments du burger en marchant entièrement dessus grâce aux [contrôles de déplacement](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Contr%C3%B4les#contr%C3%B4les-de-d%C3%A9placements). Faire tomber des éléments des burgers les uns sur les autres est la seule manière de les confectionner.
+Les éléments du burgers disposés sur le terrain sont composés en quatre parties. Il est possible de les faire chuter en marchant sur les quatre parties grâce aux [contrôles de déplacement](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Contr%C3%B4les#contr%C3%B4les-de-d%C3%A9placements). Les parties du burger sur lesquelles le joueur marche s'affaissent pour donner une indication visuelle.
+
+ Faire tomber des éléments des burgers les uns sur les autres est la seule manière de les confectionner.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 163237" src="https://github.com/user-attachments/assets/b2a7b9a9-7fe8-4296-aa87-09395ad1bf6d" />
