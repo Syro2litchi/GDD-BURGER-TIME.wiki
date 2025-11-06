@@ -1,4 +1,4 @@
-La caméra permet de voir le jeu de face. Elle affiche : 
+La caméra permet de voir le jeu de face. Elle affiche le jeu à la verticale, et les éléments suivants : 
 
 * Le niveau, avec le joueur, les ennemis, et les couches de nourritures et les assiettes pour assembler les burgers.
 
