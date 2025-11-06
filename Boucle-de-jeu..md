@@ -32,13 +32,13 @@ Lors du succès d'un niveau, une animation de victoire se lance.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 144010" src="https://github.com/user-attachments/assets/2cbc7da5-609d-49f5-8b4d-b4136c30e97a" />
 
-A la suite de cette animation la boucle de jeu reprends au [lancement du niveau](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#lancement-du-niveau), avec un nouveau niveau.
+A la suite de cette animation la boucle de jeu reprends au lancement du niveau, avec un nouveau niveau.
 
 ***
 
 ### Vie perdue
 
-Lorsque le cuisinier est touché par un ennemi, le jeu reprends au [lancement du niveau](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#lancement-du-niveau) en gardant le progrès déjà effectué sur le niveau.
+Lorsque le cuisinier est touché par un ennemi, le jeu reprends au lancement du niveau en gardant le progrès déjà effectué sur le niveau.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 150350" src="https://github.com/user-attachments/assets/142f1181-319f-45d3-8b2a-46062a940c7b" />
 
@@ -53,6 +53,14 @@ Lorsque le cuisinier est touché par un ennemi et qu'il n'as plus de vie en rés
 
 ***
 
+### Enregistrer son score
+
+Si le score de votre partie fait partie des cinq meilleur enregistrés, vous entrez le nom sous lequel enregistrer votre score.
+
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-06 164017" src="https://github.com/user-attachments/assets/c50b9613-485b-4e1c-864a-d611a1390882" />
+
+***
+
 ### Ecran des meilleurs scores
 
 Après que la partie soit arrêtée par un GAME OVER, un écran des meilleurs scores est montré au joueur.
@@ -61,8 +69,8 @@ Après que la partie soit arrêtée par un GAME OVER, un écran des meilleurs sc
 
 ***
 
-### Score de la partie
+### Gains de score
 
-A la suite des meilleurs scores, le score de la partie jouée est montré au affiché à l'écran.
+A la suite des meilleurs scores, un écran affiche quelles actions dans le jeu octroient du score, et le nombre de points qu'elles permettent d'obtenir.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 150803" src="https://github.com/user-attachments/assets/8258969d-3415-4dfd-9f29-b3611fc15277" />
