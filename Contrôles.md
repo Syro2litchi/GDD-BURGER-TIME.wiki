@@ -1,6 +1,6 @@
 ### Démarrer le jeu
 
-Si le nombre de crédits est suffisant (supérieur à 0, ou à 1 en multijoueur), Le bouton 1 PLAYER permet de lancer le jeu pour un joueur et le bouton 2 PLAYERS permet de le lancer pour deux joueurs.
+Si le nombre de crédits est suffisant (supérieur à 0, ou à 1 en multijoueur), Le bouton "1 PLAYER" permet de lancer le jeu pour un joueur et le bouton "2 PLAYERS" permet de le lancer pour deux joueurs.
 
 ***
 
