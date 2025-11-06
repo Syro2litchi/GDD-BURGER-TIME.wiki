@@ -1,1 +1,1 @@
-1. [Accueil](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Accueil)
+1. [Accueil](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki)
