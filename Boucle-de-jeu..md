@@ -4,7 +4,7 @@ Une fois le bouton Start pressé, le jeu se lance.
 
 ### Game Ready
 
-La première phase de jeu est l'affichage du texte "Game Ready", qui indique au joueur de se tenir prêt au lancement de la partie.
+La première phase de jeu est l'affichage du texte "GAME READY", qui indique au joueur de se tenir prêt au lancement de la partie.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 142537" src="https://github.com/user-attachments/assets/2437c8c1-51ad-4e1a-8d57-ad3f00016538" />
 
@@ -47,7 +47,7 @@ Lorsque le cuisinier est touché par un ennemi, le jeu reprends au [lancement du
 
 ### Dernière vie perdue
 
-Lorsque le cuisinier est touché par un ennemi et qu'il n'as plus de vie en réserve, le joueur est confronté à un écran "Game Over", puis la partie s'arrête.
+Lorsque le cuisinier est touché par un ennemi et qu'il n'as plus de vie en réserve, le joueur est confronté à un écran "GAME OVER", puis la partie s'arrête.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 142442" src="https://github.com/user-attachments/assets/37f51f00-3399-4de0-9f2c-d7b4d1f58b6c" />
 
@@ -55,7 +55,7 @@ Lorsque le cuisinier est touché par un ennemi et qu'il n'as plus de vie en rés
 
 ### Ecran des meilleurs scores
 
-Après que la partie soit arrêtée par un Game Over, un écran des meilleurs scores est montré au joueur.
+Après que la partie soit arrêtée par un GAME OVER, un écran des meilleurs scores est montré au joueur.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 150758" src="https://github.com/user-attachments/assets/7f7427ab-a0b1-4b04-9fe3-a52d8b8cdfad" />
 
