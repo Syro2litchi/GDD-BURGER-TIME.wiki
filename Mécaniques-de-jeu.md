@@ -6,7 +6,7 @@ Les déplacements de BurgerTime s'effectuent sur la gauche et sur la droite, ain
 
 ### Poivre
 
-Le poivre est une mécanique défensive mise à disposition du joueur. Il est possible de lancer du poivre grâce aux [contrôles du poivre](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Contr%C3%B4les#contr%C3%B4les-du-poivre). Si un ennemi reçoit du poivre, il est immobilisé un instant et le joueur peux passer sur la position de se dernier sans être touché.
+Le poivre est une mécanique défensive mise à disposition du joueur. Il est possible de lancer une gerbe de poivre grâce aux [contrôles du poivre](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Contr%C3%B4les#contr%C3%B4les-du-poivre). Tous les ennemis pris dans cette gerbe de poivre sont immobilisés 3 secondes et le joueur peux passer sur la position de se dernier sans être touché.
 
 <img width="366" height="500" alt="Capture d&#39;écran 2025-11-05 163252" src="https://github.com/user-attachments/assets/4d3dd0ce-360c-4e00-89ad-f4260a00f12b" />
 
