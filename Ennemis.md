@@ -25,6 +25,6 @@ Quand il se trouve sur la même ligne horizontale que le joueur, l'œuf descendr
 
 ### Le cornichon
 
-Quand il se trouve sur la même ligne horizontale que le joueur, le cornichon adoptera un comportement aléatoire en rencontrant une échelle. Il est ainsi possible qu'il monte, qu'il descende, ou qu'il reste sur la même ligne horizontale que le joueur.
+Quand il se trouve sur la même ligne horizontale que le joueur, le cornichon adoptera un comportement aléatoire en rencontrant une échelle. Il est ainsi possible qu'il monte, qu'il descende, ou qu'il reste sur la même ligne horizontale que le joueur. De plus, le cornichon n'apparaît en jeu qu'à partir du niveau 3.
 
 <img width="628" height="392" alt="Capture d&#39;écran 2025-11-06 105817" src="https://github.com/user-attachments/assets/ba06ec1b-07f5-4ff0-8f5d-2ccf82db6459" />
