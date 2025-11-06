@@ -16,6 +16,8 @@ Le poivre est une mécanique défensive mise à disposition du joueur. Il est po
 
 La glace, le thé, et les frites sont des objets qui peuvent apparaître dans le niveau. Une fois récoltés, ils donnent respectivement 500, 1000, et 1500 points en plus de donner une utilisation supplémentaire du [poivre](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu#poivre).
 
+<img width="366" height="500" alt="Capture d&#39;écran 2025-11-06 094559" src="https://github.com/user-attachments/assets/d8358caa-c228-4fc8-a4b5-91d3c052533e" />
+
 ***
 
 ### Confectionner un burger
