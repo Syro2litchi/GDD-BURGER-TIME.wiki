@@ -12,6 +12,12 @@ Le poivre est une mécanique défensive mise à disposition du joueur. Il est po
 
 ***
 
+### Glace, thé, et frites
+
+La glace, le thé, et les frites sont des objets qui peuvent apparaître dans le niveau. Une fois récoltés, ils donnent respectivement 500, 1000, et 1500 points en plus de donner une utilisation supplémentaire du [poivre]().
+
+***
+
 ### Confectionner un burger
 
 Pour confectionner un burger, il faut [faire chuter ses éléments](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/M%C3%A9caniques-de-jeu#faire-tomber-un-%C3%A9l%C3%A9ment-du-burger) dans leurs emplacements en bas de l'écran. Une fois les quatre burgers du niveau confectionnés, le [niveau suivant](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Boucle-de-jeu.#lancement-du-niveau) se lance.
