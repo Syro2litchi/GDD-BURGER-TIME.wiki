@@ -1,4 +1,4 @@
-Il existe trois ennemis différents dans BurgerTime : Le [hot dog](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Ennemis#le-hot-dog), l'[œuf](url), et le [cornichon](url).
+Il existe trois ennemis différents dans BurgerTime : Le [hot dog](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Ennemis#le-hot-dog), l'[œuf](https://github.com/Syro2litchi/GDD-BURGER-TIME/wiki/Ennemis#l%C5%93uf), et le [cornichon](url).
 Le comportement des trois types d'ennemi est très similaire , mais il possèdent tout de même des différences.
 
 ### Logique commune aux ennemis
